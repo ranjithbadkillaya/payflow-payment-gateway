@@ -1,0 +1,100 @@
+
+.payment-form {
+  margin-top: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.amount-input select {
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  color: #172554;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.amount-input select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #a0aaba;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.amount-input {
+  display: grid;
+  grid-template-columns: 1fr 115px;
+  gap: 10px;
+}
+
+.amount-input select {
+  cursor: pointer;
+}
+
+.pay-button {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pay-button:hover {
+  background: #1d4ed8;
+}
+
+.secure-note {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.pay-button:disabled {
+  background-color: #a5a5a5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pay-button:not(:disabled) {
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .amount-input {
+    grid-template-columns: 1fr 100px;
+  }
+}
